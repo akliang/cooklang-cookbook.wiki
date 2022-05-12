@@ -32,40 +32,6 @@ Welcome to the cooklang-cookbook wiki!
 - Delete a recipe
 - Upload images
 
-## In progress
-- move S3 env into constants.js?
-- move a lot of this README content into Github (issues, wiki...)
-
-
-## Wishlist
-- auto ingredient highlighting
-- coverage
-- separate server/env for testing?
-- AI generate thumbnail image
-- decrease number of API calls (cache all "myrecipes" to local, preferrably all saved recipes too, view recipe and edit recipe make same API hit, add recipe and edit recipe are very similar)
-- Cooklang "ingester" to copy-paste cooklang file into db
-- voice dictation parser
-- export account
-- make cookbook PDF
-- make printable cookbook
-- session cookie secure=true
-- "Optional" detection
-- "header" mark in recipes
-- writing tests
-- "my ingredients" area?
-- "what can i cook" search feature
-- Invite
-- delete image on recipe delete
-- clean up orphan photos
-- upgrade photos to be insertable in recipe?
-- make a chef profile public toggle and bookmarkable
-- dynamic recipeeditor based on desktop/mobile (https://stackoverflow.com/questions/31905684/dynamic-partial-in-handlebars)
-
-
-## Testing todo
-- selenium test for frontend
-- fix cooklang tests
-- refactor api tests for DRF style endpoints
 
 ## Development
 ```
