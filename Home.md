@@ -94,5 +94,5 @@ dc logs -f
 - person: <a href="https://www.flaticon.com/free-icons/user" title="user icons">User icons created by Bombasticon Studio - Flaticon</a>
 - upload: <a href="https://www.flaticon.com/premium-icon/upload_4131814" title="image icons">Image icons created by mim_studio - Flaticon</a>
 - cutting board: <a href="https://unsplash.com/@sanketshah">Sanket Shah</a>
-- kitchen: <a href="https://www.flaticon.com/free-icons/kitchen-utensils" title="kitchen utensils icons">Kitchen utensils icons created by kerismaker - Flaticon</a>
+- kitchen: <a href="https://www.flaticon.com/free-icons/kitchen" title="kitchen icons">Kitchen icons created by Freepik - Flaticon</a>
   
