@@ -96,4 +96,5 @@ dc logs -f
 - cutting board: <a href="https://unsplash.com/@sanketshah">Sanket Shah</a>
 - kitchen: <a href="https://www.flaticon.com/free-icons/kitchen" title="kitchen icons">Kitchen icons created by Freepik - Flaticon</a>
 - toggle switch: https://codepen.io/lhermann/pen/EBGZRZ
+- spinner: https://codepen.io/mandelid/pen/kNBYLJ
   
