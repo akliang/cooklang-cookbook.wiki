@@ -100,3 +100,8 @@ dc logs -f
   
 ![image](https://user-images.githubusercontent.com/1996656/172101004-3ae0fabe-8694-4a03-bc0e-409d7959bc0d.png)
 
+- food: <a href="https://www.flaticon.com/free-icons/salad" title="salad icons">Salad icons created by Freepik - Flaticon</a>
+- book: <a href="https://www.flaticon.com/free-icons/books" title="books icons">Books icons created by Freepik - Flaticon</a>
+- share: <a href="https://www.flaticon.com/free-icons/share" title="share icons">Share icons created by Pixel perfect - Flaticon</a>
+- happiness: <a href="https://www.flaticon.com/free-icons/happy" title="happy icons">Happy icons created by Eucalyp - Flaticon</a>
+
